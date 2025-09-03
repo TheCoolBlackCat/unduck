@@ -1362,12 +1362,12 @@ export const bangs = [
   },
   {
     c: "Shopping",
-    d: "www.amazon.com",
+    d: "www.amazon.co.uk",
     r: 33856,
-    s: "Amazon.com",
+    s: "Amazon.co.uk",
     sc: "Online",
     t: "a",
-    u: "https://www.amazon.com/s?k={{{s}}}",
+    u: "https://www.amazon.co.uk/s?k={{{s}}}",
   },
   {
     c: "News",
